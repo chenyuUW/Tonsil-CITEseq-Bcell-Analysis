@@ -1,0 +1,7 @@
+state,percent_ge1,percent_ge2,percent_ge3
+GC-DZ,58.5,32.8,18.2
+GC cycling,45.5,25.9,15.4
+GC transition,22.8,8.40,3.79
+GC-LZ,4.73,0.417,0.139
+Memory B,2.66,0.823,0.235
+Naive B,0.169,0.0879,0.0338

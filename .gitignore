@@ -1,0 +1,17 @@
+data/raw/
+data/reference/
+checkpoints/
+results/*
+!results/README.md
+*.rds
+*.Rds
+*.RData
+*.bam
+*.bai
+*.fastq*
+*.fcs
+*.mtx*
+*.zip
+.Rhistory
+.Rproj.user/
+.RData

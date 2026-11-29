@@ -1,0 +1,31 @@
+module,original_filename,original_line_range,previous_adapted_filename,adapted_line_range,source_lines,purpose
+00a_QC_threshold_diagnostics.R,batch.R,1–399,00_QC_diagnostics.R,1–401,401,QC thresholds and sensitivity
+00b_QC_retention_by_sample.R,batch.R,400–536,00_QC_diagnostics.R,402–538,137,Per-sample QC retention
+00c_exploratory_WNN_without_Harmony.R,batch.R,537–767,00_QC_diagnostics.R,539–769,231,Historical WNN trial; not primary workflow
+01_import_and_filter_samples.R,2nd test(1).R,1–113,01_WNN_and_Bcell_analysis.R,1–117,117,Import six RNA/ADT samples and primary QC
+02_remove_Y_genes_and_merge.R,2nd test(1).R,114–233,01_WNN_and_Bcell_analysis.R,118–237,120,Y-linked gene removal and merge
+03_global_RNA_ADT_WNN.R,2nd test(1).R,234–364,01_WNN_and_Bcell_analysis.R,238–368,131,"RNA/ADT PCA, Harmony, WNN, clustering and UMAP"
+04_global_lineage_marker_review.R,2nd test(1).R,365–660,01_WNN_and_Bcell_analysis.R,369–664,296,ADT/RNA markers and cluster expression export
+05_mixed_cluster_quality_review.R,2nd test(1).R,661–946,01_WNN_and_Bcell_analysis.R,665–950,286,"Lineage scores, mixed cluster QC"
+06_Bcell_subtype_marker_review.R,2nd test(1).R,947–1059,01_WNN_and_Bcell_analysis.R,951–1063,113,B-cell subtype marker inspection
+07_manual_immune_cell_annotation.R,2nd test(1).R,1060–1377,01_WNN_and_Bcell_analysis.R,1064–1381,318,Apply historical manual labels and visualize
+08_GC_pseudobulk_and_AICDA.R,2nd test(1).R,1378–1617,01_WNN_and_Bcell_analysis.R,1382–1621,240,"Donor DESeq2, GC AICDA and workspace save"
+09_exploratory_Bcell_selection_PCA.R,2nd test(1).R,1618–1980,01_WNN_and_Bcell_analysis.R,1622–1984,363,Candidate mixed clusters and PCA QC
+10_primary_Bcell_selection_PCA.R,2nd test(1).R,1981–2275,01_WNN_and_Bcell_analysis.R,1985–2279,295,Select 19 original clusters and recalculate PCA
+11_Bcell_Harmony_ADT_WNN.R,2nd test(1).R,2276–2467,01_WNN_and_Bcell_analysis.R,2280–2472,193,"B-cell Harmony, ADT PCA and WNN"
+12_Bcell_resolution_sweep.R,2nd test(1).R,2468–2565,01_WNN_and_Bcell_analysis.R,2473–2570,98,Clustering resolution comparisons
+13_Bcell_split_review_and_checkpoint.R,2nd test(1).R,2566–3059,01_WNN_and_Bcell_analysis.R,2571–3064,494,Parent-child marker/donor comparisons and checkpoint
+14_stability_setup_and_subsample_function.R,boostrap_30times.R,1–316,02_Bcell_clustering_stability.R,1–318,318,Donor-stratified resampling and stability functions
+15_run_stability_and_export.R,boostrap_30times.R,317–426,02_Bcell_clustering_stability.R,319–428,110,Run/resume and export ARI/Jaccard
+16_Azimuth_reference_mapping.R,AUTO(1).R,1–144,03_Azimuth_reference_mapping.R,1–146,146,Run reference mapping and save predictions
+17_Azimuth_overlay_and_state_labels.R,AUTO(1).R,145–352,03_Azimuth_reference_mapping.R,147–354,208,Overlay reference labels on original WNN
+18_Azimuth_AICDA_thresholds_and_reference_QC.R,AUTO(1).R,353–471,03_Azimuth_reference_mapping.R,355–473,119,AICDA threshold summaries and reference feature checks
+19_integrate_Azimuth_predictions.R,03_AICDA_after_Azimuth(1).R,1–81,04_integrate_Azimuth_predictions.R,1–83,83,Strict cell ID matching and annotation checkpoint
+20_extract_AICDA_positive.R,extract_AICDA_positive.R,1–173,05_extract_AICDA_positive.R,1–175,175,Raw UMI >= 1 selection and summaries
+21_AICDA_positive_initial_PCA.R,AICDA+ cells 聚类(1).R,1–128,06_AICDA_reclustering.R,1–130,130,Initial RNA PCA and loading QC
+22_AICDA_positive_lineage_cleanup_PCA.R,AICDA+ cells 聚类(1).R,129–274,06_AICDA_reclustering.R,131–276,146,Atlas-label exclusions and PCA
+23_AICDA_positive_reclustering.R,AICDA+ cells 聚类(1).R,275–603,06_AICDA_reclustering.R,277–605,329,"RNA graph, resolution sweep and split review"
+24_AICDA_positive_cluster_markers.R,AICDA+ cells 聚类(1).R,604–685,06_AICDA_reclustering.R,606–687,82,Resolution 0.6 markers and checkpoint
+25_AICDA_candidate_gene_visualization.R,AICDA+ cells 聚类(1).R,686–846,06_AICDA_reclustering.R,688–848,161,"Candidate gene plots, heatmap and cluster projection"
+90_optional_FCS_sample_metadata_check.R,IDextraction.R,1–59,optional_FCS_metadata_check.R,1–62,62,Local FCS metadata only; do not publish identifiers
+91_optional_Bcell_checkpoint_loader.R,Bcell_cluster.R,1–3,optional_Bcell_checkpoint_loader.R,1–5,5,Convenience reader for existing checkpoint
